@@ -1,0 +1,20 @@
+{
+  "name": "magpie-tokenharbor",
+  "version": "1.0.0",
+  "description": "Token Harbor provider for Magpie with model discovery, Pass and free model usage, and reset times.",
+  "type": "module",
+  "main": "./index.mjs",
+  "license": "MIT",
+  "author": "Mu-scorpio",
+  "repository": "github:Mu-scorpio/magpie-tokenharbor",
+  "keywords": ["magpie-plugin", "opencode-plugin", "tokenharbor"],
+  "files": ["index.mjs", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test.mjs" },
+  "magpie": {
+    "name": "Token Harbor",
+    "summary": {
+      "zh": "用 API Key 接入 Token Harbor，自动获取模型列表，分别查看 Pass 和免费模型的每周用量与重置时间。",
+      "en": "Connect Token Harbor with an API key, discover models and track weekly Pass and free model usage with reset times."
+    }
+  }
+}
